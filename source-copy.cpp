@@ -896,7 +896,7 @@ static void LoadSourceMenu(QMenu *menu, obs_source_t *source, obs_sceneitem_t *i
 		});
 		a = menu->addAction(QT_UTF8(obs_module_text("SaveTransform")));
 		QObject::connect(a, &QAction::triggered, [item] {
-			QString fileName = QFileDialog::getSaveFileName(nullptr, QT_UTF8(obs_module_text("SaveSource")), QString(),
+			QString fileName = QFileDialog::getSaveFileName(nullptr, QT_UTF8(obs_module_text("SaveTransform")), QString(),
 									"JSON File (*.json)");
 			if (fileName.isEmpty()) {
 				return;
